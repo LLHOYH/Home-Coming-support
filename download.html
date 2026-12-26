@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6849946169">
+<title>回家吃饭 · Home Coming</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#faf7ed;color:#273d32;--sage:#345c44;--muted:#506253;--glass:#ffffff87;--stroke:#fff;--mist:#dde8d0}
+*{box-sizing:border-box} body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 78% 14%,var(--mist),transparent 62%);display:grid;grid-template-rows:auto 1fr auto;justify-items:center;padding:20px 24px;text-align:center}
+header{width:min(100%,600px);text-align:right} button{border:none;background:none;font:inherit;cursor:pointer;padding:10px;color:inherit}
+main{width:min(100%,360px);align-self:center;padding-block:22px}
+img{width:106px;height:106px;border-radius:24%;box-shadow:0 14px 28px #34493624,0 0 0 1px var(--stroke)}
+h1{font-size:clamp(34px,8vw,44px);letter-spacing:-.04em;font-weight:620;line-height:1.2;margin:24px 0 0}
+p{margin:20px auto 36px;color:var(--muted);max-width:29ch;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}main a{display:flex;align-items:center;justify-content:center;min-height:59px;border-radius:40px;margin:14px 0;gap:14px;text-decoration:none;font-weight:600;background:var(--glass);border:1px solid var(--stroke);box-shadow:0 5px 15px #3449360c}main a:first-of-type{color:white;background:var(--sage);border:0}
+a:active{transform:scale(.985)}
+footer{display:flex;gap:30px;font-size:15px;color:var(--muted);padding:18px}
+:lang(en)>[lang="zh-Hans"],:lang(zh)>[lang="en"]{display:none}
+@media(prefers-color-scheme:dark){:root{background:#17231c;color:#f6f4e8;--glass:#ffffff13;--stroke:#ffffff29;--muted:#c4cfbf;--mist:#304437;--sage:#416d50}}
+</style>
+</head>
+<body>
+<header><button type="button" id="language"><span lang="zh-Hans">English</span><span lang="en">简体中文</span></button></header>
+<main>
+<img src="icon.png" alt="" width="106" height="106">
+<h1><span lang="zh-Hans">回家吃饭</span><span lang="en">Home Coming</span></h1>
+<p><span lang="zh-Hans">复制完整邀请，打开 App 加入房间。旧版可手动输入房间号和密码。</span><span lang="en">Copy the full invitation and open the app. On older versions, enter the room number and password manually.</span></p>
+<a href="https://apps.apple.com/app/id6849946169">iPhone · App Store</a>
+<a href="Home-Coming-0.4.7.apk" download>Android · APK</a>
+</main>
+<footer><a href="./"><span lang="zh-Hans">帮助</span><span lang="en">Support</span></a><a href="privacy.html"><span lang="zh-Hans">隐私政策</span><span lang="en">Privacy</span></a></footer>
+<script>
+const setLanguage = zh => {
+  document.documentElement.lang = zh ? "zh-Hans" : "en";
+  for (const link of document.querySelectorAll("footer a")) link.hash = zh ? "zh" : "";
+};
+setLanguage(navigator.language.startsWith("zh"));
+document.getElementById("language").onclick = () => setLanguage(document.documentElement.lang === "en");
+</script>
+</body></html>
